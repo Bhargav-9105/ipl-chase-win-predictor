@@ -1,0 +1,43 @@
+{
+ "loss_first": 0.4377865005709165,
+ "loss_last": 0.40876693486608057,
+ "epochs": 10,
+ "importance": {
+  "wkts18": 0.00013552732499099162,
+  "runs18": 0.0011869878883986273,
+  "elo_diff": 0.0016727802719499363,
+  "toss_chase": 0.0034654186447670376,
+  "balls_left": 0.003578246135660201,
+  "mom_rate": 0.005529323606417003,
+  "crr": 0.01787044062655143,
+  "target": 0.020757682538074196,
+  "target_minus_par": 0.032496097099516744,
+  "rrr": 0.06587007528722329,
+  "mom_gap": 0.08219276963831341,
+  "wickets_left": 0.16347734451897505,
+  "runs_left": 0.1993375031865652
+ },
+ "comeback_train_rows": 17531,
+ "comeback_test_rows": 5347,
+ "comeback_test_wins": 1167,
+ "comeback_train_wins": 2483,
+ "synthetic": 12565,
+ "smote_before": {
+  "recall": 0.17309340188517566,
+  "precision": 0.6412698412698413,
+  "f1": 0.2726045883940621,
+  "acc": 0.7983916214699832,
+  "caught": 202
+ },
+ "smote_after": {
+  "recall": 0.5595544130248501,
+  "precision": 0.5410107705053853,
+  "f1": 0.5501263689974726,
+  "acc": 0.800261829063026,
+  "caught": 653
+ },
+ "overall_after_acc": 0.7740498924406537,
+ "overall_before_acc": 0.7716345246631694,
+ "replay_p_before_last_over": 0.0098,
+ "replay_min_last_over": 0.0066
+}

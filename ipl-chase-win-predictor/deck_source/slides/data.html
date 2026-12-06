@@ -1,0 +1,20 @@
+<section id="data" class="light" data-transition="fade">
+<p class="eyebrow">Data</p>
+<h2 class="head">Real data: 1,185 IPL chases</h2>
+<div class="row">
+<div class="col" style="width:560px;gap:34px">
+<div><div class="bigstat num-xl blue">1,185</div><p class="text">completed chases (real matches)</p></div>
+<div><div class="bigstat num-xl blue">131,586</div><p class="text">ball-by-ball situations</p></div>
+<div><div class="bigstat num-xl orange">54.5%</div><p class="text">of chases were won by the chasing team</p></div>
+</div>
+<div style="flex:1">
+<table class="t" style="font-size:26px"><tr><th>Inputs (13)</th><th>What the model sees</th></tr>
+<tr><td class="k">Match state (6)</td><td>Runs left, balls left, wickets left, current rate, required rate, target</td></tr>
+<tr><td class="k">Venue</td><td>Target compared with the usual score at that ground</td></tr>
+<tr><td class="k">Team strength</td><td>Rating gap between the teams, from earlier matches only</td></tr>
+<tr><td class="k">Toss</td><td>Did the chasing team win it?</td></tr>
+<tr><td class="k">Momentum (4)</td><td>Runs and wickets in the last 3 overs, and how that compares with the required rate</td></tr>
+<tr><td class="k">Output</td><td>1 = chasing team wins, 0 = loses</td></tr></table>
+</div></div>
+<aside>We used real IPL ball-by-ball records. Every legal ball of every chase becomes one row that describes the situation right after that ball. Team strength and the venue score are computed only from matches played before each match, so nothing from the future leaks in. We removed rain-shortened matches and Super Over ties.</aside>
+</section>

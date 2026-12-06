@@ -1,0 +1,12 @@
+<section id="ablation" class="light" data-transition="fade">
+<p class="eyebrow">Inputs · ablation</p>
+<h2 class="head">Which extra inputs really help?</h2>
+<div class="row" style="gap:56px;align-items:center">
+<img class="fig" src="/_blob/007e4381b05d7439f7cd1e3a4234b81a" alt="Bar chart of change in test error when each input group is added to the six basic match-state inputs: venue par improves by 10.0, toss improves by 2.3, team strength worsens by 0.8, momentum worsens by 2.2, player strength worsens by 5.3, all together worsens by 9.5" width="1060" height="506" style="object-fit:contain">
+<div class="col" style="flex:1;gap:24px">
+<p class="text"><b>Venue par</b> is the only clear winner: it tells the model if 180 is big or small at that ground.</p>
+<p class="text" style="font-size:26px">Momentum adds nothing, because the score situation already contains it.</p>
+<p class="text" style="font-size:26px"><b>Player-strength inputs make it worse.</b> The ratings are noisy and the network overfits them.</p>
+<p class="text" style="font-size:26px">More data is not automatically better.</p></div></div>
+<aside>Ablation means adding one group of inputs at a time and seeing what happens. Blue bars are improvements, orange bars are worse. Only venue par clearly helps. Player strength actually hurts. We report that rather than hiding it. We still use the player data later for the impact analysis.</aside>
+</section>
