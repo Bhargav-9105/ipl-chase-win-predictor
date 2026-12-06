@@ -10,7 +10,7 @@ Course: PGDM Advanced Machine Learning (BAAML525), own case study.
 
 After you turn on GitHub Pages (Settings, then Pages, branch `main`, folder `/root`), the game opens at:
 
-`https://YOUR-USERNAME.github.io/ipl-chase-win-predictor/`
+`https://bhargav-9105.github.io/ipl-chase-win-predictor/`
 
 Open it on a laptop with an internet connection (it loads the three.js library from a CDN).
 You can pick a stadium and teams, bat or bowl, press 0/1/2/3/4/6/W/Wd/NB, replay four real IPL chases and take over from any ball.
